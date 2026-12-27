@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		
+		
+		
+		
+		<title>Markdown Demo - Full Test Suite | Fuisun</title>
+		<link rel="icon" href="/hexo-theme-fuisun-demo/logo.png" />
+		
+		
+		<meta name="description" content="Writing about development, design, and things I am learning." />
+		<meta property="og:description" content="Writing about development, design, and things I am learning." />
+		
+		<meta property="og:type" content="article" />
+		<meta property="og:title" content="Markdown Demo - Full Test Suite" />
+		<meta property="og:site_name" content="Fuisun" />
+		<meta property="og:url" content="/hexo-theme-fuisun-demo/2026/06/25/hello-world/" />
+		<meta property="og:image" content="https://picsum.photos/id/1016/1200/630" />
+		
+		
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+		
+		
+		<!-- Apply the saved display mode before paint to avoid a theme flash. -->
+		<script>
+			try {
+				var saved = localStorage.getItem('fuisun-mode');
+				var mode = saved === 'night' || saved === 'read' || saved === 'day' ? saved : 'read';
+				document.documentElement.setAttribute('data-mode', mode);
+				document.documentElement.classList.toggle('dark-theme', mode === 'night');
+			} catch (e) {
+				document.documentElement.setAttribute('data-mode', 'read');
+				document.documentElement.classList.toggle('dark-theme', 'read' === 'night');
+			}
+		</script>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css" />
+		<link rel="stylesheet" href="/hexo-theme-fuisun-demo/css/style.css" />
+		<noscript>
+			<style>
+				@media (max-width: 480px) {
+					.site-nav__list {
+						display: flex !important;
+						position: static;
+						border-bottom: 0;
+						padding-top: 0;
+					}
+				}
+			</style>
+		</noscript>
+		<script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.3.0/dist/iconify-icon.min.js"></script>
+		
+		<style>
+			:root {
+				--font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+				--accent: #60a5fa;
+				--accent-hover: #93c5fd;
+				--heading-mark: #60a5fa;
+				--welcome: #60a5fa;
+				
+			}
+		</style>
+	<meta name="generator" content="Hexo 8.1.2"><style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style></head>
+	<body>
+		<a class="skip-link" href="#content">Skip to content</a>
+		<header class="site-header">
+	<div class="site-header__inner">
+		<a href="/hexo-theme-fuisun-demo/" class="site-logo">Fuisun</a>
+		<nav class="site-nav" aria-label="Main">
+	<button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-nav-list" aria-label="Menu">
+		<span class="site-nav__toggle-icon" aria-hidden="true"></span>
+	</button>
+	<div class="site-nav__list" id="site-nav-list">
+		<a href="/hexo-theme-fuisun-demo/" class="site-nav__link">Home</a>
+		<a href="/hexo-theme-fuisun-demo/tags" class="site-nav__link">Tags</a>
+		<a href="/hexo-theme-fuisun-demo/archives" class="site-nav__link">Archives</a>
+	</div>
+	
+	<button type="button" class="mode-toggle" aria-label="Display mode: read">
+			<svg class="mode-toggle__icon mode-toggle__icon--night" viewBox="0 0 24 24" aria-hidden="true">
+				<path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+			</svg>
+			<svg class="mode-toggle__icon mode-toggle__icon--read" viewBox="0 0 24 24" aria-hidden="true">
+				<path d="M12 6.2C10.6 5 8.7 4.4 6.5 4.4H4v14.2h2.8c2 0 3.8.6 5.2 1.6 1.4-1 3.2-1.6 5.2-1.6H20V4.4h-2.5c-2.2 0-4.1.6-5.5 1.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+				<path d="M12 6.2v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+			</svg>
+			<svg class="mode-toggle__icon mode-toggle__icon--day" viewBox="0 0 24 24" aria-hidden="true">
+				<circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+				<path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+			</svg>
+	</button>
+	<button type="button" class="search-toggle" aria-label="Search" aria-expanded="false" aria-controls="site-search">
+		<svg class="search-toggle__icon" viewBox="0 0 24 24" aria-hidden="true">
+			<circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+			<path d="M16 16.5 20.5 21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+		</svg>
+	</button>
+</nav>
+	</div>
+</header>
+
+		<main id="content" class="site-main"><article class="post-article">
+	<header class="post-header">
+		<h1 class="post-header__title">Markdown Demo - Full Test Suite</h1>
+		<div class="post-header__meta">
+			
+			<button type="button" class="post-header__date is-updated" aria-expanded="false" aria-label="2026-06-25. Updated 2026-06-26">
+				<time datetime="2026-06-25">2026-06-25</time>
+				<span class="post-header__updated" hidden>Updated 2026-06-26</span>
+			</button>
+			
+			
+			
+			<div class="post-tags">
+				
+				<a href="/hexo-theme-fuisun-demo/tags/Markdown/" class="post-tag">#Markdown</a>
+				
+				<a href="/hexo-theme-fuisun-demo/tags/Test/" class="post-tag">#Test</a>
+				
+				<a href="/hexo-theme-fuisun-demo/tags/Hexo-Theme/" class="post-tag">#Hexo Theme</a>
+				
+				<a href="/hexo-theme-fuisun-demo/tags/Fuisun/" class="post-tag is-theme">#Fuisun</a>
+				
+			</div>
+			
+		</div>
+	</header>
+
+	
+	
+	
+	
+	
+	<nav class="post-toc post-toc--left" aria-label="Contents">
+		<button type="button" class="post-toc__toggle" aria-expanded="false" aria-controls="post-toc-panel">
+			<span class="post-toc__label">Contents</span>
+			<span class="post-toc__hide" aria-hidden="true">Hide</span>
+		</button>
+		<div class="post-toc__panel" id="post-toc-panel">
+			<div class="post-toc__panel-inner">
+				<div class="post-toc__list"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#Markdown-Demo-Full-Test-Suite"><span class="toc-text">Markdown Demo - Full Test Suite</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#Headings"><span class="toc-text">Headings</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#Heading-Level-1"><span class="toc-text">Heading Level 1</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#Heading-Level-2"><span class="toc-text">Heading Level 2</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Heading-Level-3"><span class="toc-text">Heading Level 3</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Paragraphs-Text-Formatting"><span class="toc-text">Paragraphs &amp; Text Formatting</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Lists"><span class="toc-text">Lists</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Unordered-List"><span class="toc-text">Unordered List</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Ordered-List"><span class="toc-text">Ordered List</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Task-List-Checkboxes"><span class="toc-text">Task List (Checkboxes)</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Links-and-Images"><span class="toc-text">Links and Images</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Blockquotes"><span class="toc-text">Blockquotes</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Code-Blocks-with-syntax-highlighting"><span class="toc-text">Code Blocks (with syntax highlighting)</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#JavaScript"><span class="toc-text">JavaScript</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Python"><span class="toc-text">Python</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#HTML"><span class="toc-text">HTML</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Bash-Terminal"><span class="toc-text">Bash &#x2F; Terminal</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Inline-code-example"><span class="toc-text">Inline code example</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Tables"><span class="toc-text">Tables</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Horizontal-Rules"><span class="toc-text">Horizontal Rules</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Mixed-Content-Example"><span class="toc-text">Mixed Content Example</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Math"><span class="toc-text">Math</span></a></li></ol></li></ol></div>
+			</div>
+		</div>
+	</nav>
+	
+
+	
+	<div class="post-content"><!-- @format -->
+
+<h1 id="Markdown-Demo-Full-Test-Suite"><a href="#Markdown-Demo-Full-Test-Suite" class="headerlink" title="Markdown Demo - Full Test Suite"></a>Markdown Demo - Full Test Suite</h1><p>This post contains <strong>almost every common Markdown element</strong> so you can properly test and polish your Hexo theme styling.</p>
+<hr>
+<h2 id="Headings"><a href="#Headings" class="headerlink" title="Headings"></a>Headings</h2><p>Click the hash beside a heading to fold that section.</p>
+<h1 id="Heading-Level-1"><a href="#Heading-Level-1" class="headerlink" title="Heading Level 1"></a>Heading Level 1</h1><h2 id="Heading-Level-2"><a href="#Heading-Level-2" class="headerlink" title="Heading Level 2"></a>Heading Level 2</h2><h3 id="Heading-Level-3"><a href="#Heading-Level-3" class="headerlink" title="Heading Level 3"></a>Heading Level 3</h3><h4 id="Heading-Level-4"><a href="#Heading-Level-4" class="headerlink" title="Heading Level 4"></a>Heading Level 4</h4><h5 id="Heading-Level-5"><a href="#Heading-Level-5" class="headerlink" title="Heading Level 5"></a>Heading Level 5</h5><h6 id="Heading-Level-6"><a href="#Heading-Level-6" class="headerlink" title="Heading Level 6"></a>Heading Level 6</h6><hr>
+<h2 id="Paragraphs-Text-Formatting"><a href="#Paragraphs-Text-Formatting" class="headerlink" title="Paragraphs &amp; Text Formatting"></a>Paragraphs &amp; Text Formatting</h2><p>This is a normal paragraph. You can make text <strong>bold</strong>, <em>italic</em>, or <strong><em>bold + italic</em></strong>.</p>
+<p>You can also use <code>inline code</code> inside a sentence like this: <code>const theme = "awesome"</code>.<sup><a id="footnote-ref-code" href="#footnote-code" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup></p>
+<hr>
+<h2 id="Lists"><a href="#Lists" class="headerlink" title="Lists"></a>Lists</h2><h3 id="Unordered-List"><a href="#Unordered-List" class="headerlink" title="Unordered List"></a>Unordered List</h3><ul>
+<li>First item</li>
+<li>Second item<ul>
+<li>Nested item A</li>
+<li>Nested item B</li>
+</ul>
+</li>
+<li>Third item</li>
+</ul>
+<h3 id="Ordered-List"><a href="#Ordered-List" class="headerlink" title="Ordered List"></a>Ordered List</h3><ol>
+<li>First step</li>
+<li>Second step</li>
+<li>Third step</li>
+</ol>
+<h3 id="Task-List-Checkboxes"><a href="#Task-List-Checkboxes" class="headerlink" title="Task List (Checkboxes)"></a>Task List (Checkboxes)</h3><ul>
+<li><input checked="" disabled="" type="checkbox"> Completed feature — clearly marked as done</li>
+<li><input disabled="" type="checkbox"> Pending feature — still open and easy to spot</li>
+<li><input disabled="" type="checkbox"> Another pending task</li>
+<li><input checked="" disabled="" type="checkbox"> Responsive layout polish</li>
+</ul>
+<hr>
+<h2 id="Links-and-Images"><a href="#Links-and-Images" class="headerlink" title="Links and Images"></a>Links and Images</h2><p>Visit the <a target="_blank" rel="noopener" href="https://hexo.io/docs/">official Hexo documentation</a>.</p>
+<p>Here’s a placeholder image:</p>
+<p><img src="https://picsum.photos/id/1016/1200/630" alt="Beautiful landscape"></p>
+<hr>
+<h2 id="Blockquotes"><a href="#Blockquotes" class="headerlink" title="Blockquotes"></a>Blockquotes</h2><blockquote>
+<p>This is a blockquote. It can contain multiple lines and is useful for highlighting important notes or quotes.</p>
+<p>— A wise developer</p>
+</blockquote>
+<hr>
+<h2 id="Code-Blocks-with-syntax-highlighting"><a href="#Code-Blocks-with-syntax-highlighting" class="headerlink" title="Code Blocks (with syntax highlighting)"></a>Code Blocks (with syntax highlighting)</h2><h3 id="JavaScript"><a href="#JavaScript" class="headerlink" title="JavaScript"></a>JavaScript</h3><pre class="line-numbers language-javascript" data-language="javascript"><code class="language-javascript"><span class="token keyword">function</span> <span class="token function">createTheme</span><span class="token punctuation">(</span><span class="token parameter">name</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+	<span class="token keyword">return</span> <span class="token punctuation">{</span>
+		name<span class="token punctuation">,</span>
+		<span class="token literal-property property">modes</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">'night'</span><span class="token punctuation">,</span> <span class="token string">'read'</span><span class="token punctuation">,</span> <span class="token string">'day'</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+	<span class="token punctuation">}</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword">const</span> theme <span class="token operator">=</span> <span class="token function">createTheme</span><span class="token punctuation">(</span><span class="token string">'Fuisun'</span><span class="token punctuation">)</span><span class="token punctuation">;</span><span aria-hidden="true" class="line-numbers-rows"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span></code></pre>
+
+<h3 id="Python"><a href="#Python" class="headerlink" title="Python"></a>Python</h3><pre class="line-numbers language-python" data-language="python"><code class="language-python"><span class="token keyword">def</span> <span class="token function">hello</span><span class="token punctuation">(</span>name<span class="token punctuation">:</span> <span class="token builtin">str</span><span class="token punctuation">)</span> <span class="token operator">-</span><span class="token operator">&gt;</span> <span class="token builtin">str</span><span class="token punctuation">:</span>
+    <span class="token keyword">return</span> <span class="token string-interpolation"><span class="token string">f"Hello, </span><span class="token interpolation"><span class="token punctuation">{</span>name<span class="token punctuation">}</span></span><span class="token string">! Welcome to Hexo."</span></span>
+
+<span class="token keyword">print</span><span class="token punctuation">(</span>hello<span class="token punctuation">(</span><span class="token string">"Developer"</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span aria-hidden="true" class="line-numbers-rows"><span></span><span></span><span></span><span></span></span></code></pre>
+
+<h3 id="HTML"><a href="#HTML" class="headerlink" title="HTML"></a>HTML</h3><pre class="line-numbers language-markup" data-language="markup"><code class="language-markup"><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>article</span><span class="token punctuation">&gt;</span></span>
+	<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>h2</span><span class="token punctuation">&gt;</span></span>Winter Note<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>h2</span><span class="token punctuation">&gt;</span></span>
+	<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>p</span><span class="token punctuation">&gt;</span></span>It was still bright at five.<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>p</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>article</span><span class="token punctuation">&gt;</span></span><span aria-hidden="true" class="line-numbers-rows"><span></span><span></span><span></span><span></span></span></code></pre>
+
+<h3 id="Bash-Terminal"><a href="#Bash-Terminal" class="headerlink" title="Bash / Terminal"></a>Bash / Terminal</h3><pre class="line-numbers language-bash" data-language="bash"><code class="language-bash">hexo clean
+hexo generate
+hexo server<span aria-hidden="true" class="line-numbers-rows"><span></span><span></span><span></span></span></code></pre>
+
+<h3 id="Inline-code-example"><a href="#Inline-code-example" class="headerlink" title="Inline code example"></a>Inline code example</h3><p>You can also highlight <code>hexo server</code> directly in a paragraph.</p>
+<hr>
+<h2 id="Tables"><a href="#Tables" class="headerlink" title="Tables"></a>Tables</h2><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Status</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Night, read, day</td>
+<td>Done</td>
+<td>One button, remembered in the browser</td>
+</tr>
+<tr>
+<td>Heading fold</td>
+<td>Done</td>
+<td>The hash folds that section</td>
+</tr>
+<tr>
+<td>Code fold</td>
+<td>Done</td>
+<td>The language name hides the block</td>
+</tr>
+<tr>
+<td>Search</td>
+<td>Done</td>
+<td>Opens with Ctrl or Cmd + K</td>
+</tr>
+<tr>
+<td>Math</td>
+<td>Done</td>
+<td>Rendered on the server</td>
+</tr>
+<tr>
+<td>Timeline</td>
+<td>Done</td>
+<td>Home lists the latest five posts</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="Horizontal-Rules"><a href="#Horizontal-Rules" class="headerlink" title="Horizontal Rules"></a>Horizontal Rules</h2><p>Text above the rule.</p>
+<hr>
+<p>Text below the rule.</p>
+<hr>
+<h2 id="Mixed-Content-Example"><a href="#Mixed-Content-Example" class="headerlink" title="Mixed Content Example"></a>Mixed Content Example</h2><p>Here is a paragraph introducing a code block, followed by a list:</p>
+<p>When building Hexo themes, it’s important to test how <strong>Markdown renders</strong>. Below is an example of a code block followed by a list of next steps:</p>
+<pre class="line-numbers language-css" data-language="css"><code class="language-css"><span class="token selector">.post-content</span> <span class="token punctuation">{</span>
+	<span class="token property">max-width</span><span class="token punctuation">:</span> 100%<span class="token punctuation">;</span>
+	<span class="token property">line-height</span><span class="token punctuation">:</span> 1.75<span class="token punctuation">;</span>
+<span class="token punctuation">}</span><span aria-hidden="true" class="line-numbers-rows"><span></span><span></span><span></span><span></span></span></code></pre>
+
+<p>With the page open, check:</p>
+<ul>
+<li>Fold a heading with its hash, then open it from the three dots</li>
+<li>Fold a code block from its language name</li>
+<li>Switch night, read, and day</li>
+<li>Search with Ctrl or Cmd + K</li>
+<li>Read the latest five posts on the home page</li>
+</ul>
+<hr>
+<h2 id="Math"><a href="#Math" class="headerlink" title="Math"></a>Math</h2><p>Inline: the rest energy is <mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="1.733ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 766 1000"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="E = mc^2"><g data-mml-node="mi" data-latex="E"><path data-c="1D438" d="M199 656C199 646 210 641 231 641C271 641 291 637 291 628C291 625 289 618 286 605L156 82C151 60 141 47 126 42C119 40 101 39 70 39C48 39 38 37 38 16C38 5 49 0 70 0L583 0C607 0 609 2 617 19L657 109C684 171 703 217 714 248C712 257 709 263 698 263C691 263 685 258 681 249C656 190 632 145 608 113C568 59 509 39 415 39L270 39C260 39 253 39 249 40C243 40 240 42 240 45C240 47 242 54 245 67L311 334L406 334C453 334 478 328 483 315C485 310 486 303 486 293C486 280 484 264 479 245C477 240 476 236 476 233C476 223 482 218 493 218C502 218 508 226 512 241L568 473C568 483 563 488 552 488C544 488 538 481 535 467C525 428 512 403 495 391C478 379 450 373 409 373L321 373L379 606C387 640 387 641 429 641L568 641C619 641 654 636 673 626C701 611 715 581 715 536C715 519 714 501 711 484C711 482 711 479 710 475L710 466C710 455 715 450 725 450C735 450 741 459 743 478L763 649C766 677 759 680 732 680L233 680C210 680 199 679 199 656Z"></path></g></g></g></svg><mjx-break size="4"> </mjx-break><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="6.342ex" height="2.452ex" role="img" focusable="false" viewBox="0 -833.9 2803.3 1083.9"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="E = mc^2"><g data-mml-node="mo" data-latex="="><path data-c="3D" d="M698 367L80 367C64 367 56 359 56 344C56 329 64 321 80 321L698 321C714 321 722 329 722 344C722 356 711 367 698 367M698 179L80 179C64 179 56 171 56 156C56 141 64 133 80 133L698 133C714 133 722 141 722 156C722 169 711 179 698 179Z"></path></g><g data-mml-node="mi" data-latex="m" transform="translate(1055.8,0)"><path data-c="1D45A" d="M657 442C596 442 543 412 498 353C489 412 451 442 383 442C324 442 273 416 231 363C223 407 188 442 137 442C96 442 66 409 45 344C34 312 29 293 29 287C29 278 34 273 45 273C50 273 53 274 56 276C61 285 64 292 66 299C84 375 107 413 134 413C152 413 161 399 161 371C161 358 156 331 145 290L88 63C84 51 79 25 79 19C79-1 90-11 111-11C131-11 145-1 152 19C153 24 160 49 171 92L192 181L222 295C233 318 250 341 272 365C301 397 337 413 380 413C413 413 429 391 429 348C429 335 424 308 414 267L387 153C380 124 364 64 356 32C355 25 354 21 354 19C354-1 365-11 387-11C398-11 406-8 413-1C428 14 429 21 435 48L494 285C497 298 511 321 535 353C565 393 605 413 654 413C687 413 703 391 703 348C703 309 683 236 642 129C633 106 629 87 629 74C629 25 666-11 714-11C759-11 793 14 818 64C838 104 848 131 848 144C848 153 843 158 832 158C825 157 818 148 813 137C791 58 759 18 716 18C703 18 696 28 696 47C696 62 702 84 714 115C755 222 775 295 775 333C775 404 728 442 657 442Z"></path></g><g data-mml-node="msup" data-latex="c^2" transform="translate(1933.8,0)"><g data-mml-node="mi" data-latex="c"><path data-c="1D450" d="M328 325C328 300 341 287 368 287C404 287 427 318 427 354C427 410 368 442 308 442C239 442 176 412 122 353C68 294 41 229 41 159C41 61 106-11 204-11C257-11 304 2 345 27C379 48 404 69 420 90C427 99 430 106 430 109C430 120 425 126 414 126C409 126 404 122 398 114C365 70 324 42 277 30C246 22 223 18 206 18C149 18 121 53 121 122C121 184 150 274 174 317C198 361 249 413 308 413C346 413 372 402 386 381C355 378 328 358 328 325Z"></path></g><g data-mml-node="mn" transform="translate(466,363) scale(0.707)" data-latex="2"><path data-c="32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"></path></g></g></g></g></svg></mjx-container>. A subscript in this renderer is written with a backslash: <mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.375ex;" xmlns="http://www.w3.org/2000/svg" width="2.185ex" height="1.375ex" role="img" focusable="false" viewBox="0 -442 965.6 607.6"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="a_0"><g data-mml-node="msub" data-latex="a_0"><g data-mml-node="mi" data-latex="a"><path data-c="1D44E" d="M498 144C498 153 493 158 482 158C474 158 468 151 465 137C445 58 421 18 394 18C377 18 368 32 368 60C368 73 372 97 381 132L438 357C443 376 445 387 445 392C445 412 434 422 412 422C391 422 377 410 370 387C349 424 319 442 281 442C216 442 159 409 109 343C63 281 40 217 40 150C40 63 91-11 175-11C218-11 260 12 300 58C311 20 345-11 392-11C461-11 482 70 498 144M341 374C350 353 355 339 355 330C355 326 354 321 353 314L304 122C301 111 294 99 285 87C248 41 212 18 177 18C138 18 118 48 118 107C118 131 124 167 136 215C157 300 187 357 224 388C244 405 263 413 282 413C309 413 329 400 341 374Z"></path></g><g data-mml-node="mn" transform="translate(562,-150) scale(0.707)" data-latex="0"><path data-c="30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"></path></g></g></g></g></svg></mjx-container>.</p>
+<p><mjx-container class="MathJax" jax="SVG" overflow="overflow" display="true"><svg style="vertical-align: -1.602ex;" xmlns="http://www.w3.org/2000/svg" width="25.773ex" height="5.018ex" role="img" focusable="false" viewBox="0 -1509.9 11391.6 2217.9"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="i\hbar\frac{\partial}{\partial t}\psi = -\frac{\hbar^2}{2m}\nabla^2\psi + V\psi"><g data-mml-node="mi" data-latex="i"><path data-c="1D456" d="M284 621C284 648 271 661 244 661C216 661 188 633 188 605C188 578 202 565 229 565C257 565 284 593 284 621M259 138C237 59 205 19 164 19C151 19 144 28 144 47C144 64 173 150 232 306C240 329 244 347 244 360C244 409 210 445 161 445C118 445 84 420 59 369C39 328 29 301 29 288C29 279 34 275 45 275C58 275 60 281 64 295C87 375 118 415 158 415C171 415 178 406 178 387C178 373 175 357 168 338C145 275 121 208 101 155C86 115 78 88 78 74C78 25 114-11 162-11C205-11 239 14 264 64C283 103 293 130 293 145C293 154 288 159 277 159C274 159 259 150 259 138Z"></path></g><g data-mml-node="mi" data-latex="\hbar" transform="translate(345,0)"><path data-c="210F" d="M225 632C225 629 224 623 223 616L210 564L162 564C150 564 143 558 140 547C137 534 142 527 155 527L201 527L77 32C76 29 76 24 75 19C75-1 85-11 106-11C128-11 142-1 147 20L189 191C202 242 216 295 232 323C269 384 311 415 359 415C386 415 400 395 400 354C400 316 381 244 344 137C333 107 328 85 328 72C328 25 359-11 406-11C472-11 515 66 531 126C534 137 535 143 535 145C535 154 529 159 516 159C507 159 500 152 496 139C473 59 443 19 408 19C397 19 391 27 391 43C391 60 397 84 408 116C448 227 468 301 468 338C468 409 433 445 362 445C341 445 322 441 303 433C282 424 260 410 238 389L273 527L388 527C400 527 407 533 410 545C414 558 409 564 395 564L282 564L307 664C308 670 309 675 310 678C310 689 304 694 292 694C285 694 280 693 276 692L179 684C162 683 153 674 153 659C153 650 162 645 180 645C199 645 225 646 225 632Z"></path></g><g data-mml-node="mfrac" data-latex="\frac{\partial}{\partial t}" transform="translate(880,0)"><g data-mml-node="mi" data-latex="\partial" transform="translate(400.5,676)"><path data-c="1D715" d="M256 574C256 597 241 610 212 612C243 659 288 683 347 683C439 683 484 606 484 508C484 467 476 417 461 356C444 425 401 460 334 460C257 460 190 428 130 366C70 304 40 235 40 158C40 121 53 83 79 45C110 0 158-22 225-22C315-22 390 20 449 105C505 187 566 329 566 456C566 527 548 587 512 635C473 689 418 716 349 716C282 716 232 693 198 646C171 609 157 579 157 556C157 530 171 517 199 517C229 517 256 544 256 574M439 303C439 240 420 178 381 117C338 48 287 14 228 14C162 14 124 57 124 121C124 149 131 188 145 238C159 288 173 323 188 344C228 401 277 430 334 430C407 430 439 376 439 303Z"></path></g><g data-mml-node="mrow" data-latex="\partial t" transform="translate(220,-686)"><g data-mml-node="mi" data-latex="\partial"><path data-c="1D715" d="M256 574C256 597 241 610 212 612C243 659 288 683 347 683C439 683 484 606 484 508C484 467 476 417 461 356C444 425 401 460 334 460C257 460 190 428 130 366C70 304 40 235 40 158C40 121 53 83 79 45C110 0 158-22 225-22C315-22 390 20 449 105C505 187 566 329 566 456C566 527 548 587 512 635C473 689 418 716 349 716C282 716 232 693 198 646C171 609 157 579 157 556C157 530 171 517 199 517C229 517 256 544 256 574M439 303C439 240 420 178 381 117C338 48 287 14 228 14C162 14 124 57 124 121C124 149 131 188 145 238C159 288 173 323 188 344C228 401 277 430 334 430C407 430 439 376 439 303Z"></path></g><g data-mml-node="mi" data-latex="t" transform="translate(566,0)"><path data-c="1D461" d="M330 419C330 428 320 433 299 433L218 433C244 537 257 591 257 595C257 616 246 626 225 626C202 626 188 613 182 587L145 433L56 433C34 433 23 432 23 411C23 400 33 395 54 395L135 395C86 200 62 97 62 84C62 28 100-11 156-11C194-11 227 6 256 41C280 70 297 98 308 125C312 136 314 142 314 145C314 154 309 159 299 159C291 159 285 154 281 143C247 60 206 19 157 19C140 19 131 33 131 60C131 75 133 91 137 107L208 395L297 395C323 395 330 397 330 419Z"></path></g></g><rect width="1127" height="60" x="120" y="220"></rect></g><g data-mml-node="mi" data-latex="\psi" transform="translate(2247,0)"><path data-c="1D713" d="M534 393C534 384 539 374 550 363C573 341 585 314 585 282C585 253 576 222 557 187C522 120 476 72 421 43C388 26 355 18 322 17L484 663C486 672 487 677 487 679C487 689 482 694 471 694C466 694 463 693 460 691C456 683 454 676 453 671L290 19C219 28 184 64 184 126C184 153 202 214 237 309C244 329 248 346 248 359C248 409 213 444 163 444C118 444 84 419 59 369C39 329 29 302 29 288C29 279 34 274 45 274C58 274 60 280 64 294C87 374 119 414 160 414C174 414 181 405 181 387C181 371 174 343 159 303C127 218 111 162 111 134C111 47 168-1 282-10C274-45 267-74 261-96C246-153 238-185 238-192C241-200 242-205 255-205L265-201C271-185 276-170 279-157L315-13C397-12 469 24 531 95C564 132 588 172 604 215C625 270 635 322 635 371C635 420 619 444 588 444C562 444 534 419 534 393Z"></path></g><g data-mml-node="mo" data-latex="=" transform="translate(3175.8,0)"><path data-c="3D" d="M698 367L80 367C64 367 56 359 56 344C56 329 64 321 80 321L698 321C714 321 722 329 722 344C722 356 711 367 698 367M698 179L80 179C64 179 56 171 56 156C56 141 64 133 80 133L698 133C714 133 722 141 722 156C722 169 711 179 698 179Z"></path></g><g data-mml-node="mo" data-latex="-" transform="translate(4231.6,0)"><path data-c="2212" d="M698 270L80 270C64 270 56 263 56 250C56 237 64 230 80 230L698 230C714 230 722 237 722 250C722 262 710 270 698 270Z"></path></g><g data-mml-node="mfrac" data-latex="\frac{\hbar^2}{2m}" transform="translate(5009.6,0)"><g data-mml-node="msup" data-latex="\hbar^2" transform="translate(397.6,676)"><g data-mml-node="mi" data-latex="\hbar"><path data-c="210F" d="M225 632C225 629 224 623 223 616L210 564L162 564C150 564 143 558 140 547C137 534 142 527 155 527L201 527L77 32C76 29 76 24 75 19C75-1 85-11 106-11C128-11 142-1 147 20L189 191C202 242 216 295 232 323C269 384 311 415 359 415C386 415 400 395 400 354C400 316 381 244 344 137C333 107 328 85 328 72C328 25 359-11 406-11C472-11 515 66 531 126C534 137 535 143 535 145C535 154 529 159 516 159C507 159 500 152 496 139C473 59 443 19 408 19C397 19 391 27 391 43C391 60 397 84 408 116C448 227 468 301 468 338C468 409 433 445 362 445C341 445 322 441 303 433C282 424 260 410 238 389L273 527L388 527C400 527 407 533 410 545C414 558 409 564 395 564L282 564L307 664C308 670 309 675 310 678C310 689 304 694 292 694C285 694 280 693 276 692L179 684C162 683 153 674 153 659C153 650 162 645 180 645C199 645 225 646 225 632Z"></path></g><g data-mml-node="mn" transform="translate(619.2,363) scale(0.707)" data-latex="2"><path data-c="32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"></path></g></g><g data-mml-node="mrow" data-latex="2m" transform="translate(220,-686)"><g data-mml-node="mn" data-latex="2"><path data-c="32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"></path></g><g data-mml-node="mi" data-latex="m" transform="translate(500,0)"><path data-c="1D45A" d="M657 442C596 442 543 412 498 353C489 412 451 442 383 442C324 442 273 416 231 363C223 407 188 442 137 442C96 442 66 409 45 344C34 312 29 293 29 287C29 278 34 273 45 273C50 273 53 274 56 276C61 285 64 292 66 299C84 375 107 413 134 413C152 413 161 399 161 371C161 358 156 331 145 290L88 63C84 51 79 25 79 19C79-1 90-11 111-11C131-11 145-1 152 19C153 24 160 49 171 92L192 181L222 295C233 318 250 341 272 365C301 397 337 413 380 413C413 413 429 391 429 348C429 335 424 308 414 267L387 153C380 124 364 64 356 32C355 25 354 21 354 19C354-1 365-11 387-11C398-11 406-8 413-1C428 14 429 21 435 48L494 285C497 298 511 321 535 353C565 393 605 413 654 413C687 413 703 391 703 348C703 309 683 236 642 129C633 106 629 87 629 74C629 25 666-11 714-11C759-11 793 14 818 64C838 104 848 131 848 144C848 153 843 158 832 158C825 157 818 148 813 137C791 58 759 18 716 18C703 18 696 28 696 47C696 62 702 84 714 115C755 222 775 295 775 333C775 404 728 442 657 442Z"></path></g></g><rect width="1578" height="60" x="120" y="220"></rect></g><g data-mml-node="msup" data-latex="\nabla^2" transform="translate(6827.6,0)"><g data-mml-node="mi" data-latex="\nabla"><path data-c="2207" d="M780 657C783 664 785 669 785 671C785 679 776 683 759 683L73 683C56 683 47 679 47 670L387-13C394-26 403-33 416-33C429-33 438-26 445-13M445 72L179 605L710 605Z"></path></g><g data-mml-node="mn" transform="translate(866,413) scale(0.707)" data-latex="2"><path data-c="32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"></path></g></g><g data-mml-node="mi" data-latex="\psi" transform="translate(8097.1,0)"><path data-c="1D713" d="M534 393C534 384 539 374 550 363C573 341 585 314 585 282C585 253 576 222 557 187C522 120 476 72 421 43C388 26 355 18 322 17L484 663C486 672 487 677 487 679C487 689 482 694 471 694C466 694 463 693 460 691C456 683 454 676 453 671L290 19C219 28 184 64 184 126C184 153 202 214 237 309C244 329 248 346 248 359C248 409 213 444 163 444C118 444 84 419 59 369C39 329 29 302 29 288C29 279 34 274 45 274C58 274 60 280 64 294C87 374 119 414 160 414C174 414 181 405 181 387C181 371 174 343 159 303C127 218 111 162 111 134C111 47 168-1 282-10C274-45 267-74 261-96C246-153 238-185 238-192C241-200 242-205 255-205L265-201C271-185 276-170 279-157L315-13C397-12 469 24 531 95C564 132 588 172 604 215C625 270 635 322 635 371C635 420 619 444 588 444C562 444 534 419 534 393Z"></path></g><g data-mml-node="mo" data-latex="+" transform="translate(8970.3,0)"><path data-c="2B" d="M698 274L413 274L413 559C413 575 405 583 389 583C373 583 365 575 365 559L365 274L80 274C64 274 56 266 56 250C56 234 64 226 80 226L365 226L365-59C365-75 373-83 389-83C405-83 413-75 413-59L413 226L698 226C714 226 722 234 722 250C722 263 711 274 698 274Z"></path></g><g data-mml-node="mi" data-latex="V" transform="translate(9970.6,0)"><path data-c="1D449" d="M671 680C652 680 592 683 573 683C558 683 550 675 550 660C550 650 557 645 570 644C598 643 612 633 612 616C612 607 607 595 598 580L300 107L234 619C234 636 255 644 298 644C318 644 327 651 327 668C327 678 321 683 309 683C287 683 209 680 187 680C167 680 99 683 79 683C64 683 56 675 56 660C56 649 66 644 85 644C102 644 114 642 122 640C138 635 137 633 140 614L218 4C221-13 229-22 242-22C255-22 265-15 273-2L629 564C652 600 674 623 696 632C711 639 730 643 752 644C763 645 768 652 769 667C770 678 764 683 752 683C737 683 686 680 671 680Z"></path></g><g data-mml-node="mi" data-latex="\psi" transform="translate(10740.6,0)"><path data-c="1D713" d="M534 393C534 384 539 374 550 363C573 341 585 314 585 282C585 253 576 222 557 187C522 120 476 72 421 43C388 26 355 18 322 17L484 663C486 672 487 677 487 679C487 689 482 694 471 694C466 694 463 693 460 691C456 683 454 676 453 671L290 19C219 28 184 64 184 126C184 153 202 214 237 309C244 329 248 346 248 359C248 409 213 444 163 444C118 444 84 419 59 369C39 329 29 302 29 288C29 279 34 274 45 274C58 274 60 280 64 294C87 374 119 414 160 414C174 414 181 405 181 387C181 371 174 343 159 303C127 218 111 162 111 134C111 47 168-1 282-10C274-45 267-74 261-96C246-153 238-185 238-192C241-200 242-205 255-205L265-201C271-185 276-170 279-157L315-13C397-12 469 24 531 95C564 132 588 172 604 215C625 270 635 322 635 371C635 420 619 444 588 444C562 444 534 419 534 393Z"></path></g></g></g></svg></mjx-container></p>
+<hr>
+<p><strong>End of Markdown Demo</strong></p>
+<p>This file was generated to help you fully test your custom Hexo theme. Use it to iterate on your <code>style.css</code> and layout files.</p>
+<section class="footnotes" data-footnotes="">
+<h2 id="footnote-label" class="footnotes__title">Notes</h2>
+<ol>
+<li id="footnote-code">
+<p>The inline code stays on one line. This note opens under the paragraph. <a href="#footnote-ref-code" data-footnote-backref="" aria-label="Back to reference code">↩</a></p>
+</li>
+</ol>
+</section>
+</div>
+	
+	<nav class="post-next" aria-label="More posts">
+		
+		<a class="post-next__prev" rel="prev" href="/hexo-theme-fuisun-demo/2025/12/31/year-end-note/">Previous: Year-end Note</a>
+		
+		
+		<a class="post-next__next" rel="next" href="/hexo-theme-fuisun-demo/2026/12/25/winter-note/">Next: Winter Note</a>
+		
+	</nav>
+	
+</article>
+
+
+
+</main>
+
+		<footer class="site-footer">
+	<div class="site-footer__inner">
+		<span class="site-footer__brand">Fuisun</span>
+		
+		
+		<span class="site-footer__meta">&copy; 2026 John Doe · Powered by <a class="site-footer__link" href="https://hexo.io/" target="_blank" rel="noopener">Hexo</a> · Theme <span class="site-footer__theme">Fuisun</span></span>
+	</div>
+</footer>
+		<div class="search" id="site-search" hidden data-index="/hexo-theme-fuisun-demo/search.json" data-archives="/hexo-theme-fuisun-demo/archives/">
+	<button type="button" class="search__backdrop" aria-label="Close search"></button>
+	<div class="search__panel" role="dialog" aria-modal="true" aria-label="Search">
+		<input class="search__input" type="search" placeholder="Search" aria-label="Search" />
+		<p class="search__status" hidden></p>
+		<ul class="search__results"></ul>
+	</div>
+</div>
+
+
+		<script type="application/json" id="fuisun-i18n">{"fold":{"fold":"Fold this section","show":"Show this section"},"code":{"hide":"Hide this code","show":"Show this code","copy":"Copy","copied":"Copied","failed":"Failed"},"mode":{"night":"Display mode: night","read":"Display mode: read","day":"Display mode: day"},"search":{"unavailable":"Search unavailable","no_results":"No results","browse_archives":"Browse archives","untitled":"Untitled"},"link":{"external":"external","new_tab":"opens in a new tab"}}</script>
+		<script src="/hexo-theme-fuisun-demo/js/main.js"></script>
+	</body>
+</html>

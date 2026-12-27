@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		
+		
+		
+		
+		<title>Fuisun</title>
+		<link rel="icon" href="/hexo-theme-fuisun-demo/logo.png" />
+		
+		
+		<meta name="description" content="Writing about development, design, and things I am learning." />
+		<meta property="og:description" content="Writing about development, design, and things I am learning." />
+		
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Fuisun" />
+		<meta property="og:site_name" content="Fuisun" />
+		<meta property="og:url" content="/hexo-theme-fuisun-demo/" />
+		<meta property="og:image" content="/hexo-theme-fuisun-demo/logo.png" />
+		
+		
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+		
+		
+		<!-- Apply the saved display mode before paint to avoid a theme flash. -->
+		<script>
+			try {
+				var saved = localStorage.getItem('fuisun-mode');
+				var mode = saved === 'night' || saved === 'read' || saved === 'day' ? saved : 'read';
+				document.documentElement.setAttribute('data-mode', mode);
+				document.documentElement.classList.toggle('dark-theme', mode === 'night');
+			} catch (e) {
+				document.documentElement.setAttribute('data-mode', 'read');
+				document.documentElement.classList.toggle('dark-theme', 'read' === 'night');
+			}
+		</script>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css" />
+		<link rel="stylesheet" href="/hexo-theme-fuisun-demo/css/style.css" />
+		<noscript>
+			<style>
+				@media (max-width: 480px) {
+					.site-nav__list {
+						display: flex !important;
+						position: static;
+						border-bottom: 0;
+						padding-top: 0;
+					}
+				}
+			</style>
+		</noscript>
+		<script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.3.0/dist/iconify-icon.min.js"></script>
+		
+		<style>
+			:root {
+				--font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+				--accent: #60a5fa;
+				--accent-hover: #93c5fd;
+				--heading-mark: #60a5fa;
+				--welcome: #60a5fa;
+				
+			}
+		</style>
+	<meta name="generator" content="Hexo 8.1.2"><style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style></head>
+	<body>
+		<a class="skip-link" href="#content">Skip to content</a>
+		<header class="site-header">
+	<div class="site-header__inner">
+		<a href="/hexo-theme-fuisun-demo/" class="site-logo">Fuisun</a>
+		<nav class="site-nav" aria-label="Main">
+	<button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-nav-list" aria-label="Menu">
+		<span class="site-nav__toggle-icon" aria-hidden="true"></span>
+	</button>
+	<div class="site-nav__list" id="site-nav-list">
+		<a href="/hexo-theme-fuisun-demo/" class="site-nav__link is-active">Home</a>
+		<a href="/hexo-theme-fuisun-demo/tags" class="site-nav__link">Tags</a>
+		<a href="/hexo-theme-fuisun-demo/archives" class="site-nav__link">Archives</a>
+	</div>
+	
+	<button type="button" class="mode-toggle" aria-label="Display mode: read">
+			<svg class="mode-toggle__icon mode-toggle__icon--night" viewBox="0 0 24 24" aria-hidden="true">
+				<path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+			</svg>
+			<svg class="mode-toggle__icon mode-toggle__icon--read" viewBox="0 0 24 24" aria-hidden="true">
+				<path d="M12 6.2C10.6 5 8.7 4.4 6.5 4.4H4v14.2h2.8c2 0 3.8.6 5.2 1.6 1.4-1 3.2-1.6 5.2-1.6H20V4.4h-2.5c-2.2 0-4.1.6-5.5 1.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+				<path d="M12 6.2v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+			</svg>
+			<svg class="mode-toggle__icon mode-toggle__icon--day" viewBox="0 0 24 24" aria-hidden="true">
+				<circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+				<path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+			</svg>
+	</button>
+	<button type="button" class="search-toggle" aria-label="Search" aria-expanded="false" aria-controls="site-search">
+		<svg class="search-toggle__icon" viewBox="0 0 24 24" aria-hidden="true">
+			<circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+			<path d="M16 16.5 20.5 21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+		</svg>
+	</button>
+</nav>
+	</div>
+</header>
+
+		<main id="content" class="site-main">
+
+
+
+<section class="home-hero home-hero--gradient">
+	
+	
+	<p class="home-hero__eyebrow">Hi,</p>
+	
+	<h1 class="home-hero__title">Fuisun</h1>
+	
+	<p class="home-hero__subtitle">A minimal blog built with Hexo.</p>
+	
+	
+	<p class="home-hero__description">Click to switch <button type="button" class="home-mode" data-mode="night">night</button>, <button type="button" class="home-mode" data-mode="read">read</button>, or <button type="button" class="home-mode" data-mode="day">day</button>.</p>
+	
+	
+	
+	<div class="home-hero__links">
+		
+		
+		
+		
+		
+		<a class="home-link" href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
+			<iconify-icon class="home-link__icon" icon="simple-icons:github" aria-hidden="true"></iconify-icon>
+			<span>GitHub</span>
+		</a>
+		
+		
+		
+		
+		
+		<a class="home-link" href="mailto:hello@example.com" aria-label="Email">
+			<iconify-icon class="home-link__icon" icon="mdi:email" aria-hidden="true"></iconify-icon>
+			<span>Email</span>
+		</a>
+		
+	</div>
+	
+	<div class="home-hero__actions">
+		<a href="/hexo-theme-fuisun-demo/archives" class="home-btn home-btn--primary">Browse archives</a>
+		<a href="/hexo-theme-fuisun-demo/tags" class="home-btn home-btn--ghost">Explore tags</a>
+	</div>
+</section>
+
+<section class="home-stats" aria-label="Site stats">
+	<a class="home-stat" href="/hexo-theme-fuisun-demo/archives">
+		<span class="home-stat__value">5</span>
+		<span class="home-stat__label">Posts</span>
+	</a>
+	<a class="home-stat" href="/hexo-theme-fuisun-demo/tags">
+		<span class="home-stat__value">5</span>
+		<span class="home-stat__label">Tags</span>
+	</a>
+	
+	<a class="home-stat" href="/hexo-theme-fuisun-demo/2026/12/25/winter-note/">
+		<span class="home-stat__value">2026-12-25</span>
+		<span class="home-stat__label">Latest post</span>
+	</a>
+	
+</section>
+
+<section class="home-section">
+	<div class="home-section__header">
+		<h2 class="home-section__title">Latest posts</h2>
+		
+	</div>
+	
+<div class="timeline">
+	
+	<section class="timeline__group">
+		<h2 class="timeline__year"><a class="timeline__year-link" href="/hexo-theme-fuisun-demo/archives/2026/">2026</a></h2>
+		<ol class="timeline__list">
+			
+			<li class="timeline__item">
+				<a class="timeline__link" href="/hexo-theme-fuisun-demo/2026/12/25/winter-note/">
+					<time datetime="2026-12-25">2026-12-25</time>
+					<span class="timeline__title">Winter Note</span>
+				</a>
+			</li>
+			
+			<li class="timeline__item">
+				<a class="timeline__link" href="/hexo-theme-fuisun-demo/2026/06/25/hello-world/">
+					<time datetime="2026-06-25">2026-06-25</time>
+					<span class="timeline__title">Markdown Demo - Full Test Suite</span>
+				</a>
+			</li>
+			
+		</ol>
+	</section>
+	
+	<section class="timeline__group">
+		<h2 class="timeline__year"><a class="timeline__year-link" href="/hexo-theme-fuisun-demo/archives/2025/">2025</a></h2>
+		<ol class="timeline__list">
+			
+			<li class="timeline__item">
+				<a class="timeline__link" href="/hexo-theme-fuisun-demo/2025/12/31/year-end-note/">
+					<time datetime="2025-12-31">2025-12-31</time>
+					<span class="timeline__title">Year-end Note</span>
+				</a>
+			</li>
+			
+			<li class="timeline__item">
+				<a class="timeline__link" href="/hexo-theme-fuisun-demo/2025/01/01/new-year-note/">
+					<time datetime="2025-01-01">2025-01-01</time>
+					<span class="timeline__title">New Year Note</span>
+				</a>
+			</li>
+			
+		</ol>
+	</section>
+	
+	<section class="timeline__group">
+		<h2 class="timeline__year"><a class="timeline__year-link" href="/hexo-theme-fuisun-demo/archives/2024/">2024</a></h2>
+		<ol class="timeline__list">
+			
+			<li class="timeline__item">
+				<a class="timeline__link" href="/hexo-theme-fuisun-demo/2024/12/31/end-of-2024/">
+					<time datetime="2024-12-31">2024-12-31</time>
+					<span class="timeline__title">End of 2024</span>
+				</a>
+			</li>
+			
+		</ol>
+	</section>
+	
+</div>
+
+</section></main>
+
+		<footer class="site-footer">
+	<div class="site-footer__inner">
+		<span class="site-footer__brand">Fuisun</span>
+		
+		
+		<span class="site-footer__meta">&copy; 2026 John Doe · Powered by <a class="site-footer__link" href="https://hexo.io/" target="_blank" rel="noopener">Hexo</a> · Theme <span class="site-footer__theme">Fuisun</span></span>
+	</div>
+</footer>
+		<div class="search" id="site-search" hidden data-index="/hexo-theme-fuisun-demo/search.json" data-archives="/hexo-theme-fuisun-demo/archives/">
+	<button type="button" class="search__backdrop" aria-label="Close search"></button>
+	<div class="search__panel" role="dialog" aria-modal="true" aria-label="Search">
+		<input class="search__input" type="search" placeholder="Search" aria-label="Search" />
+		<p class="search__status" hidden></p>
+		<ul class="search__results"></ul>
+	</div>
+</div>
+
+
+		<script type="application/json" id="fuisun-i18n">{"fold":{"fold":"Fold this section","show":"Show this section"},"code":{"hide":"Hide this code","show":"Show this code","copy":"Copy","copied":"Copied","failed":"Failed"},"mode":{"night":"Display mode: night","read":"Display mode: read","day":"Display mode: day"},"search":{"unavailable":"Search unavailable","no_results":"No results","browse_archives":"Browse archives","untitled":"Untitled"},"link":{"external":"external","new_tab":"opens in a new tab"}}</script>
+		<script src="/hexo-theme-fuisun-demo/js/main.js"></script>
+	</body>
+</html>
